@@ -103,7 +103,7 @@ const navLinks = [
     const toggle = navbar.querySelector<HTMLButtonElement>(".navbar-toggle");
     const links = navbar.querySelector<HTMLElement>(".navbar-links");
     if (!toggle || !links) return;
-    const mobileMenu = window.matchMedia("(max-width: 1023px)");
+    const mobileMenu = window.matchMedia("(max-width: 1149px)");
 
     const setMenuOpen = (isOpen: boolean) => {
       links.dataset.open = String(isOpen);
@@ -248,7 +248,7 @@ const navLinks = [
     display: none;
   }
 
-  @media (min-width: 1024px) {
+  @media (min-width: 1150px) {
     .navbar-links a {
       position: relative;
     }
@@ -409,7 +409,7 @@ const navLinks = [
   }
 
   /* Small desktops */
-  @media (min-width: 1024px) and (max-width: 1279px) {
+  @media (min-width: 1150px) and (max-width: 1279px) {
     .navbar-links {
       gap: 1.5rem;
     }
@@ -434,7 +434,7 @@ const navLinks = [
   }
 
   /* Tablet and mobile: hamburger menu */
-  @media (max-width: 1023px) {
+  @media (max-width: 1149px) {
     .navbar {
       display: flex;
       width: calc(100% - 1.5rem);
